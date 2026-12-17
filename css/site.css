@@ -30,3 +30,6 @@ a:hover { color: #060606; }
   .entry-title { font-size: 26px; }
   .entry-content ul, .entry-content ol { padding-left: 24px; }
 }
+.back-link { margin-top: 40px; }
+.back-link hr { width: 60px; margin: 0 0 16px; border: 0; border-top: 1px solid #ccc; }
+.back-link p { margin: 0; }
