@@ -33,3 +33,6 @@ a:hover { color: #060606; }
 .back-link { margin-top: 40px; }
 .back-link hr { width: 60px; margin: 0 0 16px; border: 0; border-top: 1px solid #ccc; }
 .back-link p { margin: 0; }
+/* Bold header sitting directly on top of its list */
+.entry-content p.list-head { margin-bottom: 0; }
+.entry-content p.list-head + ul { margin-top: 0; }
