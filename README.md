@@ -10,6 +10,7 @@ Hosted free on Cloudflare Pages; every push to `main` deploys automatically.
 - `css/site.css` — all styling (mimics the old WordPress "Arke" theme)
 - `_redirects` — old WordPress post addresses pointing at their new homes
 - `404.html` — "page not found" page
+- `tuner/index.html` — guitar tuner at `/tuner/` (one self-contained file; it uses the phone's microphone and stores nothing)
 
 ## Common edits
 
